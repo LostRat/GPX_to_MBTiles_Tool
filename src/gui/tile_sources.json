@@ -1,0 +1,76 @@
+[
+  {
+    "id": "usgs-topo",
+    "name": "USGS Topo",
+    "url": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Map services and data available from U.S. Geological Survey, National Geospatial Program.",
+    "minZoom": 2,
+    "maxZoom": 16
+  },
+  {
+    "id": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "Map data: © OpenStreetMap contributors (ODbL) | Rendering: © OpenStreetMap (CC-BY-SA)",
+    "minZoom": 1,
+    "maxZoom": 19
+  },
+  {
+    "id": "opentopomap",
+    "name": "OpenTopoMap",
+    "url": "https://a.tile.opentopomap.org/{z}/{x}/{y}.png",
+    "attribution": "Map data: © OpenStreetMap contributors, SRTM | Map style: © OpenTopoMap (CC-BY-SA)",
+    "minZoom": 1,
+    "maxZoom": 17
+  },
+  {
+    "id": "esri-world-imagery",
+    "name": "Esri World Imagery",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Tiles © Esri — Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community",
+    "minZoom": 1,
+    "maxZoom": 18
+  },
+  {
+    "id": "esri-world-topo",
+    "name": "Esri World Topo",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Tiles © Esri — Source: Esri, DeLorme, NAVTEQ, TomTom, Intermap, iPC, USGS, FAO, NPS, NRCAN, GeoBase, Kadaster NL, Ordnance Survey, Esri Japan, METI, Esri China (Hong Kong), and the GIS User Community",
+    "minZoom": 1,
+    "maxZoom": 19
+  },
+  {
+    "id": "cartodb-voyager",
+    "name": "CartoDB Voyager",
+    "url": "https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors, © CARTO",
+    "minZoom": 1,
+    "maxZoom": 19
+  },
+  {
+    "id": "caltopo-topo",
+    "name": "CalTopo Topo (Requires API Key)",
+    "url": "https://caltopo.com/api/v1/map/{z}/{y}/{x}/png?key={API_KEY}",
+    "attribution": "© CalTopo",
+    "minZoom": 1,
+    "maxZoom": 16,
+    "requires_key": true
+  },
+  {
+    "id": "thunderforest-outdoors",
+    "name": "Thunderforest Outdoors (Requires API Key)",
+    "url": "https://tile.thunderforest.com/outdoors/{z}/{x}/{y}.png?apikey={API_KEY}",
+    "attribution": "© Thunderforest, © OpenStreetMap contributors",
+    "minZoom": 1,
+    "maxZoom": 22,
+    "requires_key": true
+  },
+  {
+    "id": "home-osm",
+    "name": "Home OSM Server",
+    "url": "http://192.168.44.62/hot/{z}/{x}/{y}.png",
+    "attribution": "Map data: © OpenStreetMap contributors | Home Server",
+    "minZoom": 1,
+    "maxZoom": 20
+  }
+]

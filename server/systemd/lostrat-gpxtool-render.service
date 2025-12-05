@@ -1,0 +1,20 @@
+[Unit]
+Description=GPXTool Render Service
+After=network.target renderd.service
+Requires=renderd.service
+
+[Service]
+Type=simple
+User=lostrat
+Group=lostrat
+WorkingDirectory=/home/lostrat/20251008_generate/render-service
+ExecStart=/home/lostrat/20251008_generate/render-service/venv/bin/uvicorn render_service:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=10
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

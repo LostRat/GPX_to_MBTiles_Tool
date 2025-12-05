@@ -1,0 +1,7 @@
+{
+  "render_server_url": "http://192.168.44.62:8000/render",
+  "api_keys": {
+    "caltopo": "",
+    "thunderforest": ""
+  }
+}

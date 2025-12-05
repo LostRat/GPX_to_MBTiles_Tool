@@ -1,0 +1,10 @@
+[
+  {
+    "id": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "Map data: \u00a9 OpenStreetMap contributors",
+    "minZoom": 1,
+    "maxZoom": 19
+  }
+]
