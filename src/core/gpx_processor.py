@@ -1,4 +1,18 @@
 #!/usr/bin/env python3
+"""
+GPX to Offline Map Tool - Core Processing Module
+
+Author: Ron Ledbury (https://github.com/LostRat)
+Email: Ron.Ledbury@gmail.com
+License: Apache 2.0
+
+This module provides core functionality for:
+- Parsing GPX files
+- Calculating tile coverage with zoom-scaled buffers
+- Downloading tiles from various sources
+- Generating MBTiles files for offline use
+"""
+
 import math
 import json
 import yaml

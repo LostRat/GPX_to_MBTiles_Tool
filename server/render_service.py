@@ -1,3 +1,13 @@
+"""
+GPX to Offline Map Tool - FastAPI Tile Rendering Service
+
+Author: Ron Ledbury (https://github.com/LostRat)
+Email: Ron.Ledbury@gmail.com
+License: Apache 2.0
+
+This service pre-renders tiles on a tile server before downloading,
+warming the cache for efficient offline map generation.
+"""
 
 import asyncio
 from fastapi import FastAPI, UploadFile, File, HTTPException

@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """
 GPXTool CLI - Command-line interface for GPX to MBTiles conversion
+
+Author: Ron Ledbury (https://github.com/LostRat)
+Email: Ron.Ledbury@gmail.com
+License: Apache 2.0
 """
 import argparse
 import threading

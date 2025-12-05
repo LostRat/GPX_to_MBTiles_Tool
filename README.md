@@ -2,6 +2,10 @@
 
 Offline map generation tailored to GPX routes. Builds compact `.mbtiles` packages by selecting tiles within a zoom-scaled buffer around your track. Optionally pre-render tiles on a tile server via a FastAPI service.
 
+**Author:** Ron Ledbury ([@LostRat](https://github.com/LostRat))  
+**Contact:** Ron.Ledbury@gmail.com  
+**License:** Apache 2.0
+
 ## Project Structure
 
 This project provides three ways to use GPXTool:

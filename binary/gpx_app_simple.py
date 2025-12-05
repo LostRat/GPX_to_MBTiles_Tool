@@ -1,3 +1,11 @@
+"""
+GPX to Offline Map Tool - Simplified GUI for Binary Distribution
+
+Author: Ron Ledbury (https://github.com/LostRat)
+Email: Ron.Ledbury@gmail.com
+License: Apache 2.0
+"""
+
 import customtkinter as ctk
 from tkinterdnd2 import DND_FILES, TkinterDnD
 import os
