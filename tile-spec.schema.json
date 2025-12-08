@@ -1,0 +1,115 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Tile Generation Specification",
+    "description": "A specification for defining a set of map tiles to be rendered or downloaded.",
+    "type": "object",
+    "required": [
+        "metadata",
+        "zoom_levels"
+    ],
+    "properties": {
+        "metadata": {
+            "type": "object",
+            "description": "General information about the tile set.",
+            "required": [
+                "bbox",
+                "config"
+            ],
+            "properties": {
+                "bbox": {
+                    "type": "object",
+                    "description": "The geographic bounding box for the entire tile set.",
+                    "required": [
+                        "min_lat",
+                        "max_lat",
+                        "min_lon",
+                        "max_lon"
+                    ],
+                    "properties": {
+                        "min_lat": {
+                            "type": "number"
+                        },
+                        "max_lat": {
+                            "type": "number"
+                        },
+                        "min_lon": {
+                            "type": "number"
+                        },
+                        "max_lon": {
+                            "type": "number"
+                        }
+                    }
+                },
+                "point_count": {
+                    "type": "integer",
+                    "description": "The number of points in the original source file (e.g., GPX trackpoints)."
+                },
+                "config": {
+                    "type": "object",
+                    "description": "Configuration parameters used to generate this tile set.",
+                    "properties": {
+                        "min_zoom": {
+                            "type": "integer"
+                        },
+                        "max_zoom": {
+                            "type": "integer"
+                        },
+                        "high_zoom_threshold": {
+                            "type": "integer"
+                        },
+                        "tile_buffer_low": {
+                            "type": "integer"
+                        },
+                        "tile_buffer_high": {
+                            "type": "integer"
+                        },
+                        "metatile_size": {
+                            "type": "integer"
+                        },
+                        "buffer_meters": {
+                            "type": "integer"
+                        }
+                    }
+                }
+            }
+        },
+        "zoom_levels": {
+            "type": "object",
+            "description": "Contains the tile definitions for each zoom level.",
+            "patternProperties": {
+                "^z[0-9]+$": {
+                    "type": "object",
+                    "properties": {
+                        "zoom": {
+                            "type": "integer",
+                            "description": "The zoom level number."
+                        },
+                        "metatile_count": {
+                            "type": "integer"
+                        },
+                        "tile_count": {
+                            "type": "integer"
+                        },
+                        "metatiles": {
+                            "type": "array",
+                            "description": "An array of metatiles, where each metatile is defined by the [x, y] coordinate of its top-left tile.",
+                            "items": {
+                                "type": "array",
+                                "minItems": 2,
+                                "maxItems": 2,
+                                "items": [
+                                    {
+                                        "type": "integer"
+                                    },
+                                    {
+                                        "type": "integer"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
